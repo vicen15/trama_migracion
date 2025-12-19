@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true">
+
+    <!-- Formato general -->
+    <property name="LOG_PATTERN"
+              value="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"/>
+
+    <!-- =============================================== -->
+    <!--  APPENDER PARA AmbitosMigracionService          -->
+    <!-- =============================================== -->
+    <appender name="AMBITO_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/AmbitoMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/AmbitoMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.ambito.AmbitoMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="AMBITO_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <!-- =============================================== -->
+    <!--  APPENDER PARA CalendariosFestivosMigracionService -->
+    <!-- =============================================== -->
+    <appender name="CALFEST_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/CalendarioFestivoMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/CalendarioFestivoMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.calendarioFestivo.CalendarioFestivoMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="CALFEST_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <!-- =============================================== -->
+    <!--  APPENDER PARA EdificiosMigracionService          -->
+    <!-- =============================================== -->
+    <appender name="EDIFICIO_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/EdificioMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/EdificioMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.edificio.EdificioMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="EDIFICIO_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <!-- =============================================== -->
+    <!--  APPENDER PARA TipoUnidadMigracionService          -->
+    <!-- =============================================== -->
+    <appender name="TIPOUNIDAD_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/TipoUnidadMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/TipoUnidadMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.tipoUnidad.TipoUnidadMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="TIPOUNIDAD_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+
+    <!-- =============================================== -->
+    <!--  APPENDER PARA UnidadMigracionService          -->
+    <!-- =============================================== -->
+    <appender name="UNIDAD_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/UnidadMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/UnidadMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.unidad.UnidadMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="UNIDAD_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <!-- ==============================================================-->
+    <!--  APPENDER PARA TipoPermisoIncidenciaAusenciaMigracionService  -->
+    <!-- ==============================================================-->
+    <appender name="TIPOPERMISOINCIDENCIAAUSENCIA_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/TipoPermisoIncidenciaAusenciaMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/TipoPermisoIncidenciaAusenciaMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.TipoPermisoIncidenciaAusencia.TipoPermisoIncidenciaAusenciaMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="TIPOPERMISOINCIDENCIAAUSENCIA_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+
+    <!-- ====================================================================-->
+    <!--  APPENDER PARA TipoPermisoIncidenciaAusenciaAmbitoMigracionService  -->
+    <!-- ====================================================================-->
+    <appender name="TIPOPERMISOINCIDENCIAAUSENCIAAMBITO_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/TipoPermisoIncidenciaAusenciaAmbitoMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/TipoPermisoIncidenciaAusenciaAmbitoMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.TipoPermisoIncidenciaAusenciaAmbito.TipoPermisoIncidenciaAusenciaAmbitoMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="TIPOPERMISOINCIDENCIAAUSENCIAAMBITO_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <!-- ====================================================================-->
+    <!--  APPENDER PARA TipoPeticionAmbitoMigracionService  -->
+    <!-- ====================================================================-->
+    <appender name="TIPOPETICIONAMBITO_FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/TipoPeticionAmbitoMigracionService.log</file>
+
+        <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+            <fileNamePattern>logs/TipoPeticionAmbitoMigracionService-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <maxHistory>30</maxHistory>
+        </rollingPolicy>
+
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+
+    <!-- Logger específico PARA LA CLASE -->
+    <logger name="es.gob.ad.servicios.horizontales.trama.migracion.service.tipoPeticionAmbito.TipoPeticionAmbitoMigracionService"
+            level="INFO" additivity="false">
+        <appender-ref ref="TIPOPETICIONAMBITO_FILE"/>
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+
+
+    <!-- =============================================== -->
+    <!-- Consola (opcional) -->
+    <!-- =============================================== -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${LOG_PATTERN}</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Root logger solo a consola -->
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+</configuration>
